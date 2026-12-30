@@ -1,0 +1,162 @@
+/* スマホ(幅390px前後)を基準にし、広い画面は後ろで調整する */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3f4f7;
+  color: #1f2430;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 12px 16px;
+  background: #fff;
+  border-bottom: 1px solid #dde0e7;
+}
+
+.header,
+main {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+input[type="search"] {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: 16px; /* 16px未満だとiPhoneで自動拡大される */
+  border: 1px solid #b9bfcc;
+  border-radius: 8px;
+}
+
+/* カテゴリボタンは横スクロールで1行に収める */
+.categories {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  overflow-x: auto;
+}
+
+button {
+  min-height: 44px;
+  font: inherit;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.category {
+  flex-shrink: 0;
+  padding: 0 16px;
+  background: #fff;
+  border: 1px solid #b9bfcc;
+  border-radius: 22px;
+}
+
+.category[aria-pressed="true"] {
+  background: #2457d6;
+  border-color: #2457d6;
+  color: #fff;
+}
+
+main {
+  padding: 12px 16px 96px;
+}
+
+.count,
+.empty {
+  color: #5d6576;
+  font-size: 0.85rem;
+}
+
+.empty {
+  padding: 32px 0;
+  text-align: center;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.card {
+  min-width: 0;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #dde0e7;
+  border-radius: 12px;
+}
+
+.card h2 {
+  font-size: 1rem;
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: 4px;
+  padding: 0 8px;
+  background: #e6edfc;
+  color: #1c449f;
+  font-size: 0.75rem;
+  border-radius: 4px;
+}
+
+.card pre {
+  margin: 8px 0;
+  padding: 12px;
+  background: #f3f4f7;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  white-space: pre-wrap; /* 長い行は折り返す */
+  overflow-wrap: anywhere;
+}
+
+.tags {
+  margin-bottom: 8px;
+  color: #5d6576;
+  font-size: 0.8rem;
+}
+
+.copy {
+  width: 100%;
+  background: #2457d6;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+.copy:active {
+  background: #1c449f;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  background: #1f2430;
+  color: #fff;
+  border-radius: 24px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.toast.show {
+  opacity: 1;
+}

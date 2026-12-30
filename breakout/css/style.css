@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #10131a;
+  color: #e8ebf2;
+  font-family: system-ui, sans-serif;
+}
+
+.game {
+  width: min(100%, 512px);
+  padding: 16px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1a1f2b;
+  border: 2px solid #3a4256;
+  border-radius: 6px;
+  touch-action: none; /* タッチ操作中の画面スクロールを防ぐ */
+}
+
+.help {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #9aa3b8;
+}

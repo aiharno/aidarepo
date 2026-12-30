@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ブロック崩し</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>ブロック崩し</h1>
+    <div class="status">
+      <span>スコア: <strong id="score">0</strong></span>
+      <span>残り: <strong id="lives">3</strong></span>
+    </div>
+    <canvas id="canvas" width="480" height="360"></canvas>
+    <p class="help">移動: ← → キー / マウス / タッチ　開始: スペースキー / クリック / タップ</p>
+  </main>
+
+  <!-- 読み込み順に依存関係があるため、順番を変えないこと -->
+  <script src="js/config.js"></script>
+  <script src="js/paddle.js"></script>
+  <script src="js/ball.js"></script>
+  <script src="js/bricks.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
